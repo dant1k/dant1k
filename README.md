@@ -11,6 +11,7 @@ Building institutional US equity & SEC regulatory data pipelines, deterministic 
 [![Python SDK](https://img.shields.io/badge/PyPI-pip_install_fizland-0EA5E9?style=flat-square)](https://github.com/fizland-com/fizland-mcp#python-sdk-zero-dependencies)
 [![Org](https://img.shields.io/badge/Org-@fizland--com-18181B?style=flat-square)](https://github.com/fizland-com)
 [![X](https://img.shields.io/badge/X-@dant1kk-18181B?style=flat-square)](https://x.com/dant1kk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kos_Horbunov-0A66C2?style=flat-square)](https://www.linkedin.com/in/kostiantyn-horbunov-4513a822b/)
 
 </div>
 
@@ -53,6 +54,6 @@ claude mcp add --transport http fizland https://fizland.com/api/mcp
 
 <div align="center">
 
-[fizland.com](https://fizland.com) · [AI & MCP Docs](https://fizland.com/docs/ai) · [Methodology](https://fizland.com/methodology) · [GitHub Org](https://github.com/fizland-com) · [X (@dant1kk)](https://x.com/dant1kk)
+[fizland.com](https://fizland.com) · [AI & MCP Docs](https://fizland.com/docs/ai) · [Methodology](https://fizland.com/methodology) · [GitHub Org](https://github.com/fizland-com) · [X (@dant1kk)](https://x.com/dant1kk) · [LinkedIn](https://www.linkedin.com/in/kostiantyn-horbunov-4513a822b/)
 
 </div>
