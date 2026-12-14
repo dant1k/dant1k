@@ -31,14 +31,14 @@ claude mcp add --transport http fizland https://fizland.com/api/mcp
 
 ---
 
-### Selected Public Work
+### Fizland Ecosystem
 
-| Project | Focus | Stack |
+| Surface | Description | Link |
 | --- | --- | --- |
-| [**fizland-com/fizland-mcp**](https://github.com/fizland-com/fizland-mcp) | Public read-only MCP server (20 tools), OpenAPI 3.1 spec & Python SDK for US equities, SEC 13F, Form 4 & Congress trades | `Python` · `MCP` · `OpenAPI 3.1` |
-| [**shadowflow**](https://github.com/dant1k/shadowflow) | Real-time anomaly & coordinated trading detection for prediction markets with AI analysis | `Python` · `AI` · `Analytics` |
-| [**zora-intelligence-dashboard**](https://github.com/dant1k/zora-intelligence-dashboard) | Real-time token & market activity analytics dashboard | `TypeScript` · `Next.js` · `FastAPI` |
-| [**tg-summary-bot**](https://github.com/dant1k/tg-summary-bot) | LLM-powered Telegram intelligence bot for chat summaries, `$ticker` extraction & daily digests | `Python` · `Aiogram` · `OpenAI` |
+| **Fizland MCP & SDK** | Public read-only MCP server (20 tools), OpenAPI 3.1 spec & zero-dependency Python SDK | [`fizland-com/fizland-mcp`](https://github.com/fizland-com/fizland-mcp) |
+| **Research Terminal** | 11,400+ US equities, 9,500+ SEC 13F funds, Form 4 insiders, Congress trades & 25 live digests | [fizland.com](https://fizland.com) |
+| **AI & MCP Docs** | Streamable HTTP endpoint, OpenAPI 3.1 schema, `llms.txt` & benchmark methodology | [fizland.com/docs/ai](https://fizland.com/docs/ai) |
+| **Data Methodology** | Source provenance, SEC EDGAR filing cadences & deterministic `A+..F` Smart Money Score | [fizland.com/methodology](https://fizland.com/methodology) |
 
 ---
 
