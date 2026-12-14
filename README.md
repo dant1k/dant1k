@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kos
+# Kos Horbunov
 
 **Founder & Systems Engineer at [Fizland](https://fizland.com)**
 
